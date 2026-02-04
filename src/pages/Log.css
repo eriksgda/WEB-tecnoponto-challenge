@@ -1,0 +1,7 @@
+.log-content{
+    margin: 18px;
+
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+}
