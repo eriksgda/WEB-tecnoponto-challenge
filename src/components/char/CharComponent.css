@@ -1,0 +1,89 @@
+.char-card {
+  width: 80vw;
+  margin: 1.5rem auto;
+
+  display: flex;
+  align-items: stretch;
+  gap: 1.5rem;
+
+  background-color: #2a2a2a;
+  color: #f1f1f1;
+
+  border-radius: 16px;
+  padding: 1.5rem;
+
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+}
+
+.char-image img {
+  width: 160px;
+  height: 160px;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+.char-details {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.char-details h3 {
+  font-size: 1.4rem;
+  color: #97ce4c;
+}
+
+.char-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.char-meta span {
+  background-color: #3a3a3a;
+  padding: 0.3rem 0.7rem;
+  border-radius: 999px;
+  font-size: 0.85rem;
+}
+
+.char-episodes {
+  width: 35%;
+  min-width: 240px;
+  max-height: 220px;
+
+  background-color: #242424;
+  border-radius: 12px;
+  padding: 0.8rem;
+
+  display: flex;
+  flex-direction: column;
+}
+
+.char-episodes h4 {
+  margin-bottom: 0.5rem;
+  font-size: 0.95rem;
+  color: #97ce4c;
+}
+
+.episode-list {
+  overflow-y: auto;
+  max-height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+
+  padding-right: 6px;
+}
+
+.episode-item {
+  background-color: #333;
+  padding: 0.5rem;
+  border-radius: 8px;
+  font-size: 0.8rem;
+}
+
+.episode-item strong {
+  display: block;
+  color: #97ce4c;
+}
